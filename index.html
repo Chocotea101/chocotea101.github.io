@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="초코티 놀이터 — 심심할 때 가볍게 즐기는 무료 웹 게임 모음. 설치 없이 브라우저에서 바로 플레이하세요.">
+<title>초코티 놀이터 🎮 — 무료 웹 게임 모음</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;
+    background: radial-gradient(ellipse at 50% 0%, #241a3d 0%, #12122b 55%, #0b0b1e 100%);
+    color:#e8e8f5; min-height:100vh; line-height:1.7;
+  }
+  main { max-width:760px; margin:0 auto; padding:64px 20px 90px; }
+  .logo { font-size:15px; font-weight:800; color:#ffd54d; letter-spacing:2px; margin-bottom:10px; }
+  h1 { font-size:clamp(30px, 6vw, 44px); font-weight:900; line-height:1.25; margin-bottom:14px; }
+  .intro { color:#b8b8d8; font-size:16px; margin-bottom:48px; max-width:560px; word-break:keep-all; }
+  h2 { font-size:20px; margin:44px 0 16px; color:#fff; }
+  .games { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:16px; }
+  .card {
+    display:block; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12);
+    border-radius:18px; padding:24px 22px; text-decoration:none; color:inherit;
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  a.card:hover { transform:translateY(-3px); border-color:#ffd54d; background:rgba(255,255,255,.08); }
+  .card .emoji { font-size:38px; display:block; margin-bottom:12px; }
+  .card h3 { font-size:18.5px; font-weight:900; margin-bottom:6px; color:#fff; }
+  .card p { font-size:14px; color:#b0b0d0; word-break:keep-all; }
+  .card .play {
+    display:inline-block; margin-top:14px; background:#e5231b; color:#fff;
+    font-size:13.5px; font-weight:800; padding:8px 18px; border-radius:99px;
+  }
+  .card.soon { opacity:.55; }
+  .card.soon .play { background:rgba(255,255,255,.14); }
+  .about { color:#a8a8c8; font-size:14.5px; word-break:keep-all; }
+  footer {
+    margin-top:70px; padding-top:22px; border-top:1px solid rgba(255,255,255,.1);
+    font-size:12.5px; color:rgba(255,255,255,.4); display:flex; gap:16px; flex-wrap:wrap;
+  }
+  footer a { color:rgba(255,255,255,.6); }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">CHOCOTEA'S PLAYGROUND</div>
+  <h1>초코티 놀이터 🎮</h1>
+  <p class="intro">
+    심심한 순간을 위해 만드는 작고 이상한 무료 웹 게임들입니다.
+    회원가입도, 설치도, 결제도 없습니다. 브라우저에서 바로 열고, 웃고, 닫으면 됩니다.
+  </p>
+
+  <h2>지금 플레이 가능</h2>
+  <div class="games">
+    <a class="card" href="/dont-press/">
+      <span class="emoji">🔴</span>
+      <h3>절대로 누르지 마시오</h3>
+      <p>빨간 버튼이 하나 있습니다. 누르지 말라고 적혀 있습니다. 그런데 누르면… 버튼이 말을 걸기 시작합니다.
+      협박하고, 매수하고, 도망가고, 웁니다. 엔딩은 2개. 당신은 어느 쪽 인간입니까?</p>
+      <span class="play">▶ 플레이 (무료)</span>
+    </a>
+    <div class="card soon">
+      <span class="emoji">🛡️</span>
+      <h3>Tank Arena</h3>
+      <p>탑다운 탱크 슈팅 게임. 조준하고, 쏘고, 살아남으세요. 현재 열심히 만드는 중입니다.</p>
+      <span class="play">준비 중</span>
+    </div>
+  </div>
+
+  <h2>이 사이트는</h2>
+  <p class="about">
+    한 명의 개발자가 "이런 게 있으면 웃기지 않을까?" 싶은 것들을 하나씩 만들어 올리는 공간입니다.
+    거창한 목표는 없습니다. 당신이 3분 정도 피식거리다 가면 성공입니다.
+    새 게임은 완성되는 대로 이 페이지에 추가됩니다. 게임에 대한 의견이나 버그 제보는
+    <a href="https://github.com/Chocotea101" target="_blank" rel="noopener" style="color:#8ab4ff">GitHub</a>으로 남겨 주세요.
+  </p>
+
+  <footer>
+    <span>© 2026 초코티 놀이터</span>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <a href="https://github.com/Chocotea101" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>

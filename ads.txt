@@ -1,0 +1,4 @@
+# Google AdSense 게시자 ID를 받으면:
+# 1) 아래 줄에서 pub-0000000000000000 을 본인 게시자 ID로 교체
+# 2) 줄 맨 앞의 "# " 제거
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
