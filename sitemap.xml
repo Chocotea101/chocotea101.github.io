@@ -13,6 +13,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://chocotea101.github.io/kkulbam-sniper/</loc>
+    <lastmod>2026-07-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chocotea101.github.io/kkulbam-sniper/privacy.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://chocotea101.github.io/privacy.html</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>yearly</changefreq>

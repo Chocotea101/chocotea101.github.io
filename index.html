@@ -80,6 +80,12 @@
       <p id="t-g1-desc"></p>
       <span class="play" id="t-g1-play"></span>
     </a>
+    <a class="card" href="/kkulbam-sniper/">
+      <span class="emoji">🎯</span>
+      <h3 id="t-g3-title"></h3>
+      <p id="t-g3-desc"></p>
+      <span class="play" id="t-g3-play"></span>
+    </a>
     <div class="card soon">
       <span class="emoji">🛡️</span>
       <h3>Tank Arena</h3>
@@ -109,6 +115,9 @@ const HUB_I18N = {
     g1Title: '절대로 누르지 마시오',
     g1Desc: '빨간 버튼이 하나 있습니다. 누르지 말라고 적혀 있습니다. 그런데 누르면… 버튼이 말을 걸기 시작합니다. 협박하고, 매수하고, 도망가고, 웁니다. 엔딩은 2개. 당신은 어느 쪽 인간입니까?',
     g1Play: '▶ 플레이 (무료)',
+    g3Title: '꿀밤 스나이퍼',
+    g3Desc: '당신은 「정의구현부 꿀밤과」 저격 요원. 총알 대신 꿀밤을 쏩니다. 죄목은 전부 사소합니다 — 회식에서 "딱 한 잔만 더" 7회, 엘리베이터 닫힘버튼 연타. 최종 보스는 「월요일」.',
+    g3Play: '▶ 플레이 (무료)',
     g2Desc: '탑다운 탱크 슈팅 게임. 조준하고, 쏘고, 살아남으세요. 현재 열심히 만드는 중입니다.',
     g2Play: '준비 중',
     aboutH: '이 사이트는',
@@ -125,6 +134,9 @@ const HUB_I18N = {
     g1Title: 'Do NOT Press',
     g1Desc: "There's a red button. It says DO NOT PRESS. But if you press it… the button starts talking. It threatens you, bribes you, runs away, and cries. Two endings. Which kind of human are you?",
     g1Play: '▶ Play (free)',
+    g3Title: 'Flick Sniper',
+    g3Desc: 'You are a sniper for the Bureau of Petty Justice. You fire forehead flicks instead of bullets. All crimes are minor — 7 rounds of "just one more drink", elevator button mashing. Final boss: MONDAY.',
+    g3Play: '▶ Play (free)',
     g2Desc: 'Top-down tank shooter. Aim, shoot, survive. Currently in the oven.',
     g2Play: 'In development',
     aboutH: 'About this site',
@@ -148,6 +160,9 @@ function applyLang() {
   document.getElementById('t-g1-title').textContent = T.g1Title;
   document.getElementById('t-g1-desc').textContent = T.g1Desc;
   document.getElementById('t-g1-play').textContent = T.g1Play;
+  document.getElementById('t-g3-title').textContent = T.g3Title;
+  document.getElementById('t-g3-desc').textContent = T.g3Desc;
+  document.getElementById('t-g3-play').textContent = T.g3Play;
   document.getElementById('t-g2-desc').textContent = T.g2Desc;
   document.getElementById('t-g2-play').textContent = T.g2Play;
   document.getElementById('t-about-h').textContent = T.aboutH;
